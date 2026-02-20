@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch Farmgrocery Application",
+      "request": "launch",
+      "mainClass": "com.farmgrocery.farmgrocery.FarmgroceryApplication",
+      "projectName": "farmgrocery",
+      "envFile": "${workspaceFolder}/farmgrocery/.env"
+    }
+  ]
+}

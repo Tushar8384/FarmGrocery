@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+/* Set one base font globally so typography remains consistent without per-component overrides. */
+*{
+  font-family: "Outfit", sans-serif;
+}
+
+@theme {
+  /* Theme tokens are referenced across components; keep brand colors defined in one place. */
+  --color-primary: #4fbf8b;
+  --color-primary-dull: #44ae7c;
+}
+
+.no-scrollbar::-webkit-scrollbar{
+  display: none;
+}
+
+
+
